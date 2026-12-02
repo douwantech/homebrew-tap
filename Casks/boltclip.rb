@@ -1,6 +1,6 @@
 cask "boltclip" do
-  version "1.0.0"
-  sha256 "e98dfd95b37fcc4e26390431a7ef2ce75d650fb41bb6f8a933f14f238f1c5e1b"
+  version "1.0.1"
+  sha256 "e6ad58b0d75c08c03871b6b668b0ea5d1f63834de5c58a7c3567af4006edc80b"
 
   url "https://github.com/douwantech/boltclip/releases/download/v#{version}/BoltClip-#{version}.dmg"
   name "BoltClip"
