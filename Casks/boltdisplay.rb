@@ -2,7 +2,7 @@ cask "boltdisplay" do
   version "1.0.0,20261202155407"
   sha256 "ab20da748ec0be6d7783b7421751788f613350a622866a24bab69b7c8f86146f"
 
-  url "https://boltdisplay.com/download/BoltDisplay-\#{version.csv.first}-\#{version.csv.second}.dmg"
+  url "https://boltdisplay.com/download/BoltDisplay-#{version.csv.first}-#{version.csv.second}.dmg"
   name "BoltDisplay"
   desc "Turn an idle Mac into a wired external display and studio peripheral"
   homepage "https://boltdisplay.com/"
@@ -12,7 +12,7 @@ cask "boltdisplay" do
     strategy :json do |json|
       next if json["version"].blank? || json["build"].blank?
 
-      "\#{json["version"]},\#{json["build"]}"
+      "#{json["version"]},#{json["build"]}"
     end
   end
 
