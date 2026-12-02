@@ -16,7 +16,7 @@ cask "boltdisplay" do
     end
   end
 
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
 
   app "BoltDisplay.app"
   app "BoltDisplay Receiver.app"
