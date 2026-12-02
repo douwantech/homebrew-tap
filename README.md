@@ -1,2 +1,7 @@
-# homebrew-banzi
-班子 Homebrew tap（私有）
+# homebrew-tap
+
+DouwanTech Homebrew tap.
+
+```bash
+brew tap douwantech/tap
+```
