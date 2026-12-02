@@ -1,11 +1,20 @@
-# homebrew-tap
+# DouwanTech Homebrew Tap
 
-DouwanTech 公开 Homebrew tap。
+Official public Homebrew tap for **DouwanTech** macOS apps and developer tools.
 
-```bash
+```sh
 brew tap douwantech/tap
-brew install --cask douwantech/tap/<app>
 ```
+
+## Available Casks
+
+| Cask | Category | Description | License | Install |
+|---|---|---|---|---|
+| **BoltDisplay** | macOS App | Turn an idle Mac into a 5K wired external display and studio peripheral ([boltdisplay.com](https://boltdisplay.com/)) | Commercial | `brew install --cask douwantech/tap/boltdisplay` |
+| **BoltClip** | macOS App | Fast offline macOS menu bar clipboard history manager with Vision image OCR ([douwantech/boltclip](https://github.com/douwantech/boltclip)) | MIT | `brew install --cask douwantech/tap/boltclip` |
+| **ship** | Developer CLI | iOS & macOS release and notarization CLI built on `asc` with guardrails ([douwantech/ship](https://github.com/douwantech/ship)) | Open Source | `brew install --cask douwantech/tap/ship` |
+
+All distributed macOS apps and binaries are signed with DouwanTech's Developer ID certificate and notarized by Apple.
 
 ## 安全与发版注意点
 
