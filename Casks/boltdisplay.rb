@@ -1,10 +1,10 @@
 cask "boltdisplay" do
-  version "1.0.0,20261202155407"
-  sha256 "ab20da748ec0be6d7783b7421751788f613350a622866a24bab69b7c8f86146f"
+  version "1.0.0,20261204162156"
+  sha256 "7ac582c0d595f98a358402db041b3b4fc598d35e77843cdb4b8e1ffee6608cf8"
 
   url "https://boltdisplay.com/download/BoltDisplay-#{version.csv.first}-#{version.csv.second}.dmg"
   name "BoltDisplay"
-  desc "Turn an idle Mac into a wired external display and studio peripheral"
+  desc "Use an old 5K iMac or Mac as a 5K 60Hz external monitor over Thunderbolt"
   homepage "https://boltdisplay.com/"
 
   livecheck do
