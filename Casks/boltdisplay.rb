@@ -1,6 +1,6 @@
 cask "boltdisplay" do
-  version "1.0.0,20261204162156"
-  sha256 "7ac582c0d595f98a358402db041b3b4fc598d35e77843cdb4b8e1ffee6608cf8"
+  version "1.0.1,20261205132015"
+  sha256 "f0a3623caf2716af3f43106e4027352e660da82de6d8656e70b167d911df1474"
 
   url "https://boltdisplay.com/download/BoltDisplay-#{version.csv.first}-#{version.csv.second}.dmg"
   name "BoltDisplay"
