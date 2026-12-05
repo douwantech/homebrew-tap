@@ -14,7 +14,7 @@ brew tap douwantech/tap
 
 | 应用 | 简介 | 协议 | 安装命令 |
 |---|---|---|---|
-| **[BoltDisplay](https://boltdisplay.com/)** | 让闲置 Mac 秒变 5K 有线副屏与工作室外设 | 商业软件 | `brew install --cask douwantech/tap/boltdisplay` |
+| **[BoltDisplay](https://boltdisplay.com/)** | 一根雷雳线把 2014–2020 款 5K iMac 或旧 Mac 变身 5K 60Hz 外接显示器（4:4:4 清晰文字 + 原机音箱/麦克风/摄像头）— [副屏教程](https://boltdisplay.com/use-imac-as-monitor/) | 商业买断（24h 试用） | `brew install --cask douwantech/tap/boltdisplay` |
 | **[BoltClip](https://github.com/douwantech/boltclip)** | 极速离线 macOS 菜单栏剪贴板历史，支持 Vision 图片文字搜索 | MIT | `brew install --cask douwantech/tap/boltclip` |
 
 ### 命令行工具（Formulae）

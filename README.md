@@ -14,7 +14,7 @@ brew tap douwantech/tap
 
 | App | Description | License | Install |
 |---|---|---|---|
-| **[BoltDisplay](https://boltdisplay.com/)** | Turn an idle Mac into a 5K wired external display and studio peripheral | Commercial | `brew install --cask douwantech/tap/boltdisplay` |
+| **[BoltDisplay](https://boltdisplay.com/en/)** | Use a 2014–2020 5K iMac or spare Mac as a 5K 60Hz external monitor over 1 Thunderbolt cable (4:4:4 Crisp Text, native speakers/mic/cam) — [5K iMac Guide](https://boltdisplay.com/en/use-imac-as-monitor/) | Commercial (24h trial) | `brew install --cask douwantech/tap/boltdisplay` |
 | **[BoltClip](https://github.com/douwantech/boltclip)** | Fast offline macOS menu bar clipboard history manager with Vision image OCR | MIT | `brew install --cask douwantech/tap/boltclip` |
 
 ### CLI Tools (Formulae)
