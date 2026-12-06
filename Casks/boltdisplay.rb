@@ -1,6 +1,6 @@
 cask "boltdisplay" do
-  version "1.0.1,20261205132015"
-  sha256 "f0a3623caf2716af3f43106e4027352e660da82de6d8656e70b167d911df1474"
+  version "1.0.2,20261206035050"
+  sha256 "0b3a984931cd5d1f10954606a00f73a80eccf8849acb0e4708fd70f00dac27bf"
 
   url "https://boltdisplay.com/download/BoltDisplay-#{version.csv.first}-#{version.csv.second}.dmg"
   name "BoltDisplay"
@@ -28,8 +28,7 @@ cask "boltdisplay" do
 
   zap trash: [
     "~/Library/Application Support/BoltDisplay",
-    "~/Library/Application Support/TargetBridge",
-    "~/Library/Application Support/TargetBridge Receiver",
+    "~/Library/Application Support/BoltDisplay Receiver",
     "~/Library/Preferences/com.boltdisplay.receiver.plist",
     "~/Library/Preferences/com.boltdisplay.sender.plist",
   ]
