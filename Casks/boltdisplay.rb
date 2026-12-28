@@ -1,8 +1,8 @@
 cask "boltdisplay" do
-  version "1.2.2,20261221150226"
-  sha256 "3fbb7e95ed4bfde9c50329c54ceacb68b7a102cdba6a7f340774af655c613f6b"
+  version "2.0.0,20261228090900"
+  sha256 "c036e281b11a4634cd009a1de825bbf0b0ba483a1b4ac3a04923c02643036ee7"
 
-  url "https://boltdisplay.com/download/BoltDisplay-#{version.csv.first}-#{version.csv.second}.dmg"
+  url "https://boltdisplay.com/download/BoltDisplay-2.0.0-20261228090900.dmg"
   name "BoltDisplay"
   desc "Use an old 5K iMac or Mac as a 5K 60Hz external monitor over Thunderbolt"
   homepage "https://boltdisplay.com/"
@@ -19,9 +19,9 @@ cask "boltdisplay" do
   depends_on macos: :big_sur
 
   app "BoltDisplay.app"
-  app "BoltDisplay Receiver.app"
 
   uninstall quit: [
+    "com.boltdisplay.app",
     "com.boltdisplay.sender",
     "com.boltdisplay.receiver",
   ]
@@ -29,13 +29,13 @@ cask "boltdisplay" do
   zap trash: [
     "~/Library/Application Support/BoltDisplay",
     "~/Library/Application Support/BoltDisplay Receiver",
+    "~/Library/Preferences/com.boltdisplay.app.plist",
     "~/Library/Preferences/com.boltdisplay.receiver.plist",
     "~/Library/Preferences/com.boltdisplay.sender.plist",
   ]
 
   caveats <<~EOS
-    BoltDisplay.app (Sender) requires macOS 14.0 (Sonoma) or later.
-    BoltDisplay Receiver.app supports macOS 11.0 (Big Sur) or later.
+    Sharing this Mac's screen requires macOS 13.0 (Ventura) or later. Making it a display requires macOS 11.0 (Big Sur) or later.
     If you installed the optional virtual audio driver (/Library/Audio/Plug-Ins/HAL/BoltDisplayAudio.driver),
     remove it from within BoltDisplay before uninstalling.
   EOS
