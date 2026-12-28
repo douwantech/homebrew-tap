@@ -1,8 +1,8 @@
 cask "boltdisplay" do
-  version "2.0.0,20261228090900"
-  sha256 "c036e281b11a4634cd009a1de825bbf0b0ba483a1b4ac3a04923c02643036ee7"
+  version "1.2.2,20261221150226"
+  sha256 "3fbb7e95ed4bfde9c50329c54ceacb68b7a102cdba6a7f340774af655c613f6b"
 
-  url "https://boltdisplay.com/download/BoltDisplay-2.0.0-20261228090900.dmg"
+  url "https://boltdisplay.com/download/BoltDisplay-1.2.2-20261221150226.dmg"
   name "BoltDisplay"
   desc "Use an old 5K iMac or Mac as a 5K 60Hz external monitor over Thunderbolt"
   homepage "https://boltdisplay.com/"
@@ -16,6 +16,7 @@ cask "boltdisplay" do
     end
   end
 
+  conflicts_with cask: "boltdisplay@2"
   depends_on macos: :big_sur
 
   app "BoltDisplay.app"
